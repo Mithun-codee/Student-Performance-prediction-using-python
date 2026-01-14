@@ -1,0 +1,14 @@
+Check basic statistics
+
+Run
+
+df.describe()
+
+
+👉 This shows
+
+Mean
+
+Min  Max
+
+Distribution

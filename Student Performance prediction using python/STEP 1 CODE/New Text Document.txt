@@ -1,0 +1,11 @@
+import pandas as pd
+
+# Create sample student dataset
+data = {
+    'Hours_Studied': [2, 4, 6, 8, 10, 3, 5, 7, 9, 1],
+    'Attendance_Percentage': [60, 65, 70, 75, 85, 62, 68, 78, 88, 55],
+    'Exam_Score': [50, 55, 65, 70, 85, 52, 60, 75, 90, 45]
+}
+
+df = pd.DataFrame(data)
+df

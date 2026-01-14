@@ -1,0 +1,14 @@
+Check dataset info
+
+Run this:
+
+df.info()
+
+
+👉 This shows:
+
+Number of rows
+
+Data types
+
+Missing values

@@ -1,0 +1,5 @@
+plt.scatter(df['Attendance_Percentage'], df['Exam_Score'])
+plt.xlabel('Attendance Percentage')
+plt.ylabel('Exam Score')
+plt.title('Attendance vs Exam Score')
+plt.show()

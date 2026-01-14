@@ -1,0 +1,7 @@
+import matplotlib.pyplot as plt
+
+plt.scatter(df['Hours_Studied'], df['Exam_Score'])
+plt.xlabel('Hours Studied')
+plt.ylabel('Exam Score')
+plt.title('Hours Studied vs Exam Score')
+plt.show()

@@ -1,0 +1,2 @@
+X = df[['Hours_Studied', 'Attendance_Percentage']]
+y = df['Exam_Score']

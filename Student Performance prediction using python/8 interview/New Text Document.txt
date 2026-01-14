@@ -1,0 +1,2 @@
+“I used Linear Regression to predict exam scores based on hours studied and attendance.
+The model performance was evaluated using MAE and R² score.”
